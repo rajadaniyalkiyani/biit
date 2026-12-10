@@ -2,7 +2,7 @@ name: Build and Deploy NodeJS App on AWS
 on:
   push:
     branches:
-    - main
+    - mainnnn
   
 jobs:
   Build-App:
@@ -34,6 +34,6 @@ jobs:
         uses: aws-actions/amazon-ecs-deploy-task-definition@v2
         with:
           task-definition: ecs-task.json
-          service: node-app-srv-1
-          cluster: node-app-dev
+          service: pseb-service
+          cluster: pseb-ecr-clust
           wait-for-service-stability: true        
