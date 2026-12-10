@@ -1,7 +1,7 @@
 {
   "family": "essential-app-prmsbz",
   "networkMode": "awsvpc",
-  "executionRoleArn": "arn:aws:iam::754677790296:role/ecsTaskExecutionRole",
+  "executionRoleArn": "arn:aws:iam::754677790296:role/service-role/ecsTaskExecutionRole",
   "containerDefinitions": [
     {
       "name": "pseb-container",
