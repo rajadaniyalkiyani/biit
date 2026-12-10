@@ -2,19 +2,23 @@
   "family": "essential-app-prmsbz",
   "networkMode": "awsvpc",
   "executionRoleArn": "arn:aws:iam::754677790296:role/ecsTaskExecutionRole",
-
   "containerDefinitions": [
     {
-      "name": "node-web-app",
+      "name": "pseb-container",
       "image": "754677790296.dkr.ecr.ap-southeast-2.amazonaws.com/pseb-ecr-repo:latest",
       "essential": true,
       "portMappings": [
-        {
-          "containerPort": 8080,
-          "hostPort": 8080,
-          "protocol": "tcp"
+        { "containerPort": 8080, "hostPort": 8080, "protocol": "tcp" }
+      ],
+      "logConfiguration": {
+        "logDriver": "awslogs",
+        "options": {
+          "awslogs-group": "/ecs/essential-app-prmsbz",
+          "awslogs-region": "ap-southeast-2",
+          "awslogs-stream-prefix": "ecs",
+          "awslogs-create-group": "true"
         }
-      ]
+      }
     }
   ],
   "requiresCompatibilities": ["FARGATE"],
