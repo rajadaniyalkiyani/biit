@@ -1,7 +1,8 @@
 {
   "family": "node-app-tasks",
   "networkMode": "awsvpc",
-  "executionRoleArn": "arn:aws:iam::754677790296:user/pseb-ecr-user",
+  "executionRoleArn": "arn:aws:ecr:ap-southeast-2:754677790296:repository/pseb-ecr-repo",
+
   "containerDefinitions": [
     {
       "name": "node-web-app",
