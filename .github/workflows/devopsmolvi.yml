@@ -13,7 +13,7 @@ jobs:
 
       - name: Build the Docker Image
         run: |
-         docker build . --tag pseb-ecr-repo:latest 754677790296.dkr.ecr.ap-southeast-2.amazonaws.com/pseb-ecr-repo:latest
+         docker build . --tag 754677790296.dkr.ecr.ap-southeast-2.amazonaws.com/pseb-ecr-repo:latest
          
       - name: Configure AWS Credentials
         uses: aws-actions/configure-aws-credentials@v2
